@@ -1,4 +1,16 @@
-html {
-  height: 100%;
-  width: 100%;
+body {
+background-color: #d90d0d; /* Lilás bem clarinho */
+font-family: Arial, sans-serif;
+text-align: center;
+color: #ffa861;
+paddingc: 20px;
+}
+h1 {
+color: #f5ffa8; /* Azul escuro */
+}
+img {
+
+border: 5px solid #ffed29;
+border-radius: 15px;
+margin-top: 25px;
 }
